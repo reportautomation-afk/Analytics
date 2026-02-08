@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "metabase": {
+      "serverUrl": "https://n8nstaging.healthkart.com/mcp/84924aa7-896a-493a-880b-280e5aa4323d"
+    },
+    "knowledge-graph": {
+      "serverUrl": "http://172.21.219.245:7004/api/mcp/"
+    },
+    "googlesheet": {
+      "serverUrl": "https://n8nstaging.healthkart.com/mcp/bb82494f-c262-416e-af1d-b6f32ea3092c"
+    },
+    "gmail": {
+      "serverUrl": "https://n8nstaging.healthkart.com/mcp/f66bb4f3-6192-402a-8b05-535d7a664f91"
+    },
+    "google-drive": {
+      "serverUrl": "https://n8nstaging.healthkart.com/mcp/fac0cee1-c074-4fbd-8a45-fe1df7b8500d"
+    },
+    "AWS-S3": {
+      "serverUrl": "https://n8nstaging.healthkart.com/mcp/41b4b047-2bdb-41c0-88a0-145d35a02a33"
+    },
+    "google-analytics": {
+      "serverUrl": "https://n8nstaging.healthkart.com/mcp/b35db49e-a809-4151-a2cf-8f828ea027ec"
+    },
+    "github": {
+      "serverUrl": "https://n8nstaging.healthkart.com/mcp/8e73bad0-c927-4f5d-9061-c366902470b6"
+    },
+    "knowledge-graph-memory": {
+      "serverUrl": "http://172.21.219.245:7006/mcp/"
+    },
+    "db-mcpserver": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "http://172.21.219.245:6002/mcp",
+        "--header",
+        "Authorization: Bearer auth-123",
+        "--allow-http"
+      ]
+    },
+    "notebooklm": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "notebooklm-mcp@latest"
+      ]
+    }
+  }
+}
